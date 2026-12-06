@@ -81,20 +81,13 @@ object Boguslaw {
 
 <div align="center">
 
-<img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bogusklosek&layout=compact&hide_border=true&bg_color=0d1117&title_color=F89820&text_color=c9d1d9&langs_count=6" />
 <img width="70%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=bogusklosek&hide_border=true&background=0d1117&stroke=30363d&ring=7F52FF&fire=F89820&currStreakLabel=F89820&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" />
-
-</div>
-
-
-### 👾 Eating my contributions
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogusklosek/bogusklosek/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogusklosek/bogusklosek/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man contribution graph" width="100%" src="https://raw.githubusercontent.com/bogusklosek/bogusklosek/output/pacman-contribution-graph.svg">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogusklosek/bogusklosek/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogusklosek/bogusklosek/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" width="100%" src="https://raw.githubusercontent.com/bogusklosek/bogusklosek/output/pacman-contribution-graph.svg">
+</picture>
+  
 </div>
 
 <details>
